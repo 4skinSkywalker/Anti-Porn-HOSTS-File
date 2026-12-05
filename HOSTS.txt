@@ -3517,6 +3517,7 @@
 0.0.0.0 arvut.org
 0.0.0.0 arxhamster.com
 0.0.0.0 aryehpride.tumblr.com
+0.0.0.0 aryion.com
 0.0.0.0 as.adwise.bg
 0.0.0.0 as.sexad.net
 0.0.0.0 asaakira.com
@@ -14881,6 +14882,7 @@
 0.0.0.0 giannaman.blogspot.com
 0.0.0.0 giannamichaelspics.blogspot.com
 0.0.0.0 giantessbooru.com
+0.0.0.0 giantesscity.com
 0.0.0.0 giantessfan.com
 0.0.0.0 giantsandgirls.com
 0.0.0.0 gibby666.tumblr.com
@@ -35157,6 +35159,7 @@
 0.0.0.0 sixapart.112.2o7.net
 0.0.0.0 sixcooler.de
 0.0.0.0 sixscissors.com
+0.0.0.0 sizebooru.com
 0.0.0.0 size.booru.org
 0.0.0.0 sizzlinghotpix.tumblr.com
 0.0.0.0 sj88.com
